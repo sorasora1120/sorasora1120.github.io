@@ -16,7 +16,7 @@
 <style>
   :root {
     color-scheme: dark;
-    --bg: #0c0c0d; --bg2: #141416; --ink: #ecebe7; --sub: #a4a3a0; --dim: #6e6e72; --line: #2a2a2e;
+    --bg: #0c0c0d; --bg2: #141416; --ink: #ecebe7; --sub: #bdbcb8; --dim: #8b8b90; --line: #2a2a2e;
     --navy: #9fb0cc;
     --en: "Jost", "Noto Sans JP", sans-serif;
     --min: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
@@ -261,8 +261,8 @@
     .hero { padding: 130px 0 90px; }
     .hero-grid { grid-template-columns: 1fr; gap: 64px; }
     .show::before { top: -16px; right: -12px; }
-    section { padding: 110px 0; }
-    .sec-head { grid-template-columns: 1fr; gap: 24px; margin-bottom: 56px; }
+    section { padding: 84px 0; }
+    .sec-head { grid-template-columns: 1fr; gap: 20px; margin-bottom: 40px; }
     .sec-head p { justify-self: start; }
     .tws { grid-template-columns: 1fr 1fr; gap: 48px 24px; }
     .tw:nth-child(3n+2) { margin-top: 0; }
@@ -290,14 +290,17 @@
   @media (max-width: 560px) {
     .wrap { padding: 0 20px; }
     .hero h1 { letter-spacing: .06em; }
-    .tws { gap: 36px 14px; }
-    .tw:nth-child(even) { margin-top: 28px; }
-    .tw-meta { grid-template-columns: 1fr; gap: 0; padding-top: 12px; }
-    .tw-meta .n, .tw-meta i { display: none; }
-    .tw-meta b { font-size: 12.5px; }
-    .tw-meta span { font-size: 10.5px; letter-spacing: .08em; }
+    /* 2026-12-01「なんか質わるい」：スマホは実績を1列で大きく見せる（小さい2列＋ずらしは安っぽく見えた） */
+    .tws { grid-template-columns: 1fr; gap: 34px; }
+    .tw:nth-child(even) { margin-top: 0; }
+    .tw-img { aspect-ratio: 16/10; border: 1px solid var(--line); }
+    .tw-meta { grid-template-columns: 1fr auto; gap: 0 12px; padding-top: 12px; }
+    .tw-meta .n { display: none; }
+    .tw-meta b { font-size: 14.5px; }
+    .tw-meta span { font-size: 11.5px; letter-spacing: .08em; }
     .services { grid-template-columns: 1fr; }
-    .svc, .svc + .svc { padding: 30px 0 32px; border-right: none; }
+    .svc, .svc + .svc { padding: 22px 0 24px; border-right: none; }
+    .svc h3 { margin: 12px 0 8px; }
     .role { grid-template-columns: 1fr; gap: 12px; }
     .price .yen { font-size: 34px; }
     .qa summary { font-size: 14px; gap: 14px; }
